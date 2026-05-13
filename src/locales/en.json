@@ -1,0 +1,221 @@
+{
+  "nav": {
+    "home": "Home",
+    "heritage": "Heritage",
+    "events": "Events",
+    "investment": "Investment",
+    "about": "About",
+    "favorites": "Favorites",
+    "support": "Support"
+  },
+  "hero": {
+    "badge": "Powered by AI",
+    "title": "Your Smart Gateway to",
+    "titleHighlight": "Saudi Arabia",
+    "subtitle": "Ask anything about government services, investment opportunities, tourism, and Saudi heritage. Our AI assistant guides you every step of the way.",
+    "askPlaceholder": "Ask anything about Saudi Arabia...",
+    "askButton": "Ask Now",
+    "voiceButton": "Voice Input",
+    "examples": "Try asking:",
+    "example1": "How to start a tech company in Riyadh?",
+    "example2": "What are visa requirements for tourists?",
+    "example3": "How to obtain heritage site permits?"
+  },
+  "stats": {
+    "services": "Government Services",
+    "sites": "Heritage Sites",
+    "users": "Happy Users",
+    "languages": "Languages"
+  },
+  "features": {
+    "title": "Everything You Need",
+    "subtitle": "Comprehensive platform to navigate Saudi Arabia's services, heritage, and investment landscape",
+    "ai": {
+      "title": "AI-Powered Assistant",
+      "desc": "Understands your queries in Arabic and English, providing accurate and up-to-date information."
+    },
+    "voice": {
+      "title": "Voice Input",
+      "desc": "Speak naturally and let our AI understand your request in your preferred language."
+    },
+    "heritage": {
+      "title": "Heritage & Tourism",
+      "desc": "Explore Saudi Arabia's rich cultural heritage, historical sites, and tourism destinations."
+    },
+    "investment": {
+      "title": "Investment Hub",
+      "desc": "Find all the information needed to start your business or invest in the Kingdom."
+    },
+    "multilang": {
+      "title": "Bilingual Support",
+      "desc": "Full Arabic and English support with RTL layout for seamless navigation."
+    },
+    "support": {
+      "title": "Human Support",
+      "desc": "Connect directly with government representatives when AI cannot fully answer your query."
+    }
+  },
+  "stitch": {
+    "badge": "Powered by Maha AI",
+    "headlineA": "Discover the",
+    "headlineB": "Heart",
+    "headlineC": "of Saudi Arabia",
+    "sub": "From the ancient ruins of AlUla to the futuristic skyline of Riyadh, let our AI-powered concierge craft your perfect journey through the Kingdom.",
+    "startJourney": "Start Your Journey Today",
+    "watchVision": "Watch the Vision",
+    "popular": "Popular Explorations",
+    "chipHeritage": "Find heritage sites",
+    "chipEvents": "Upcoming events",
+    "chipInvest": "How to invest",
+    "statEvents": "Curated Events",
+    "statInvestOpp": "Tracked opportunities",
+    "statProvinces": "Provinces",
+    "legacy": "Legacy",
+    "bentoHeritageTitle": "Unveil the Heritage",
+    "bentoHeritageDesc": "Explore the cradle of civilizations and world heritage sites from Nejd to the Hejaz.",
+    "exploreSites": "Explore Sites",
+    "bentoEventsTitle": "Live the Events",
+    "bentoEventsDesc": "Experience world-class concerts, festivals, and sporting events throughout the Kingdom.",
+    "viewCalendar": "View Calendar",
+    "bentoInvestTitle": "Investment Hub",
+    "bentoInvestDesc": "Be part of Vision 2030. Discover lucrative opportunities in the Kingdom's booming sectors.",
+    "bentoModernTitle": "Modern Wonders",
+    "bentoModernDesc": "Witness the transformation of a nation's urban landscape.",
+    "ctaTitle": "Ready to See the Future?",
+    "ctaSub": "Join millions of travelers discovering the magic of the Saudi landscape.",
+    "registerInterest": "Register Interest",
+    "connectHuman": "Connect to Human"
+  },
+  "ai": {
+    "title": "Maha AI",
+    "mahaTagline": "Your Saudi Guide",
+    "subtitle": "Ask me anything",
+    "placeholder": "Type your question here...",
+    "send": "Send",
+    "voice": "Voice",
+    "listening": "Listening...",
+    "thinking": "Thinking...",
+    "greeting": "Hello! I'm your Saudi Arabia guide. How can I help you today?",
+    "saveAnswer": "Save Answer",
+    "helpful": "Was this helpful?",
+    "yes": "Yes",
+    "no": "No",
+    "humanSupport": "Connect to Human",
+    "suggestions": "Suggestions",
+    "fallbackNotice": "Live AI is unavailable — using built-in answers. Deploy the ai-chat Edge Function and set OPENAI_API_KEY in Supabase secrets.",
+    "categories": {
+      "government": "Government",
+      "tourism": "Tourism",
+      "investment": "Investment",
+      "heritage": "Heritage",
+      "visa": "Visa"
+    }
+  },
+  "heritage": {
+    "title": "Saudi Heritage",
+    "subtitle": "Explore the Kingdom's magnificent historical sites and cultural treasures",
+    "filter": "Filter by Category",
+    "all": "All",
+    "unesco": "UNESCO",
+    "historical": "Historical",
+    "natural": "Natural",
+    "cultural": "Cultural",
+    "rating": "Your Rating",
+    "learnMore": "Learn More",
+    "getPermit": "Get Permit",
+    "visitHours": "Visit Hours",
+    "location": "Location",
+    "reviews": "reviews",
+    "addToFavorites": "Add to Favorites",
+    "removeFromFavorites": "Remove from Favorites"
+  },
+  "events": {
+    "title": "Events & Festivals",
+    "subtitle": "Discover Saudi Arabia's vibrant events, cultural festivals, and entertainment experiences",
+    "upcoming": "Upcoming",
+    "ongoing": "Ongoing",
+    "past": "Past",
+    "register": "Register Now",
+    "learnMore": "Learn More",
+    "date": "Date",
+    "location": "Location",
+    "category": "Category",
+    "free": "Free",
+    "paid": "Paid"
+  },
+  "investment": {
+    "title": "Investment & Services",
+    "subtitle": "Your complete guide to starting and growing your business in Saudi Arabia",
+    "sectors": "Key Sectors",
+    "howToStart": "How to Start",
+    "step": "Step",
+    "explore": "Explore Opportunities",
+    "permits": "Required Permits",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "vision2030": "Vision 2030",
+    "vision2030Desc": "Saudi Arabia's ambitious plan to diversify the economy and develop public service sectors"
+  },
+  "about": {
+    "title": "About Saudi Gateway",
+    "subtitle": "Our mission is to make Saudi Arabia's services, heritage, and opportunities accessible to everyone",
+    "mission": "Our Mission",
+    "missionDesc": "Saudi Gateway is an AI-powered platform designed to bridge the gap between citizens, residents, tourists, and government services in Saudi Arabia.",
+    "team": "Our Team",
+    "contact": "Contact Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "auth": {
+    "registerTitle": "Create account",
+    "registerSubtitle": "Join Saudi Gateway to save preferences across visits (prototype: data stays in this browser only).",
+    "loginTitle": "Log in",
+    "loginSubtitle": "Sign in with your email and password.",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "submitRegister": "Register",
+    "submitLogin": "Log in",
+    "logout": "Log out",
+    "haveAccount": "Already have an account?",
+    "noAccount": "No account yet?",
+    "errorRequired": "Please fill in all fields.",
+    "errorPasswordMatch": "Passwords do not match.",
+    "errorPasswordShort": "Password must be at least 6 characters.",
+    "errorEmailExists": "This email is already registered.",
+    "errorInvalidCredentials": "Invalid email or password.",
+    "errorReservedEmail": "This email is reserved for administrator access.",
+    "adminBadge": "Admin"
+  },
+  "support": {
+    "title": "Human Support",
+    "subtitle": "Connect with our support team for personalized assistance",
+    "chat": "Live Chat",
+    "email": "Email Support",
+    "phone": "Phone Support",
+    "hours": "Available 24/7",
+    "connect": "Connect Now"
+  },
+  "common": {
+    "language": "العربية",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "save": "Save",
+    "saved": "Saved",
+    "favorites": "Favorites",
+    "share": "Share",
+    "copy": "Copy Link",
+    "copied": "Copied!",
+    "readMore": "Read More",
+    "showLess": "Show Less",
+    "viewAll": "View All",
+    "backToTop": "Back to Top",
+    "comingSoon": "Coming Soon"
+  }
+}
